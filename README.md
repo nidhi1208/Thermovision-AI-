@@ -42,17 +42,8 @@ Thermovision-AI is a research and prototype project for automated wildfire/therm
 
 The project is developed by a small team. Update these names with your actual team members:
 
-- Nidhi (you)
-- Member 1 — Replace with name
-- Member 2 — Replace with name
-- Member 3 — Replace with name
+- Nidhi Haridas
+- Gaurav Bahekar
+- Vedant Kulkarni
+- Shivansh Agarwal
 
-If you provide the exact names and roles, I will update this section.
-
-## License
-
-This repository does not include a license file by default. Add a `LICENSE` if you want to make the code open-source.
-
-## Contact
-
-For questions, open an issue or contact the repository owner.
