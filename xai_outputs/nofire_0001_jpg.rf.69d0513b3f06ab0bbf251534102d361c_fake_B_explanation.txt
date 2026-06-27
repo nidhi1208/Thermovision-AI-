@@ -1,0 +1,10 @@
+PREDICTION: NO FIRE
+Confidence: 0.00%
+Detections: 0
+
+REASONING:
+✓ No fire-like patterns detected in the image
+✓ Scene lacks thermal signatures consistent with fire
+✓ Image characteristics do not match learned fire features
+✓ Detections below confidence threshold (0.25)
+✓ Region appears to be non-fire vegetation, water, or other objects

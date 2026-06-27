@@ -1,0 +1,10 @@
+PREDICTION: FIRE DETECTED
+Confidence: 98.75%
+Detections: 1
+
+REASONING:
+✓ Detected 1 potential fire region(s)
+✓ Highest confidence score: 98.75%
+✓ Average confidence: 98.75%
+✓ Detection threshold exceeded (0.25)
+✓ Visual features match fire patterns in thermal/RGB domain

@@ -1,0 +1,14 @@
+{
+  "prediction": "NO FIRE",
+  "fire_detected": false,
+  "confidence": 0.0,
+  "num_detections": 0,
+  "image_size": "128x128",
+  "gradcam_available": false,
+  "explanation": "✓ No fire-like patterns detected in the image\n✓ Scene lacks thermal signatures consistent with fire\n✓ Image characteristics do not match learned fire features\n✓ Detections below confidence threshold (0.25)\n✓ Region appears to be non-fire vegetation, water, or other objects",
+  "output_files": {
+    "annotated": "xai_outputs/nofire_0001_jpg.rf.69d0513b3f06ab0bbf251534102d361c_fake_B_annotated.png",
+    "explanation": "xai_outputs/nofire_0001_jpg.rf.69d0513b3f06ab0bbf251534102d361c_fake_B_explanation.png",
+    "explanation_text": "xai_outputs/nofire_0001_jpg.rf.69d0513b3f06ab0bbf251534102d361c_fake_B_explanation.txt"
+  }
+}
